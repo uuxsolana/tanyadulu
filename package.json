@@ -1,0 +1,1 @@
+{"name":"tanyadulu","version":"1.0.0","description":"Cek token Solana bahasa Indonesia sebelum beli — Data by CoinGecko API + Solana RPC","license":"MIT","engines":{"node":">=18"},"scripts":{"start":"node server.js","test":"node --test test/core.test.js","smoke":"node scripts/smoke.js"}}

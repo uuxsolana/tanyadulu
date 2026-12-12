@@ -1,0 +1,41 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TanyaDulu — Cek Token Solana Sebelum Beli</title>
+<meta name="description" content="Dapat link token Solana di grup WA/Telegram? Tempel di sini dulu: skor risiko bahasa Indonesia, harga Rupiah, peringatan siap forward. Data by CoinGecko API.">
+<meta name="theme-color" content="#0b1220">
+<meta property="og:title" content="TanyaDulu 🛑 Cek Token Solana Sebelum Beli">
+<meta property="og:description" content="Token ini aman gak? Cek dulu dalam bahasa Indonesia + Rupiah sebelum beli. Data by CoinGecko API.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🛑%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/style.css"></head>
+<body><main>
+<header><div class="logo" aria-hidden="true">🛑</div><div><h1>TanyaDulu</h1><p data-id="Dapat link token Solana di grup WA/Telegram? Tempel di sini dulu, jangan langsung beli." data-en="Got a Solana token link in a chat group? Paste it here first — don't buy blind."></p></div>
+<button id="lang" aria-label="Ganti bahasa / switch language">EN</button></header>
+
+<section class="card" aria-label="Cek token">
+<label for="input" data-id="Alamat token / ticker / tempel pesan WA-nya sekalian" data-en="Token address / ticker / paste the whole chat message"></label>
+<textarea id="input" rows="3" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="contoh: bang token ini aman gak? EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"></textarea>
+<div class="chips">
+<button id="paste" type="button">📋 <span data-id="Tempel dari clipboard" data-en="Paste from clipboard"></span></button>
+<button id="clear" type="button">✕ <span data-id="Bersihkan" data-en="Clear"></span></button>
+</div>
+<div class="row"><label for="amount"><span data-id="Rencana beli (Rp)" data-en="Planned buy (IDR)"></span>
+<input id="amount" type="number" inputmode="numeric" value="100000" min="0" step="10000"></label>
+<button id="go" class="primary" data-id="Cek Dulu 🔍" data-en="Check First 🔍"></button></div>
+<div class="chips" aria-label="Nominal cepat">
+<button type="button" data-amt="50000">Rp50rb</button><button type="button" data-amt="100000">Rp100rb</button>
+<button type="button" data-amt="500000">Rp500rb</button><button type="button" data-amt="1000000">Rp1jt</button>
+</div>
+<div class="chips">
+<button type="button" data-ex="EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v">USDC (contoh tenang)</button>
+<button type="button" data-ex="DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263">BONK (meme besar)</button>
+<button type="button" data-ex="demo-risky">⚠️ Contoh bahaya (fixture)</button>
+</div>
+<p class="muted small" data-id="Tanpa wallet, tanpa dana, cuma baca data publik. Skor tinggi = makin bahaya." data-en="No wallet, no funds, public data only. Higher score = more danger."></p>
+<div id="status" role="status" aria-live="polite"></div>
+</section>
+
+<section id="result" hidden aria-live="polite"></section>
+
+<section class="card"><h2 data-id="Pantauanku" data-en="My watchlist"></h2><div id="watch"></div>
+<p class="muted" data-id="Simpan hasil cek, cek ulang kapan saja — perubahan skor akan terlihat. Data tersimpan di HP ini saja." data-en="Save checks and re-run anytime — score changes are visible. Stored only on this device."></p></section>
+<footer>Data by CoinGecko API · Solana public RPC (read-only, tanpa wallet &amp; tanpa dana) · <span data-id="Bukan saran keuangan. Skor risiko adalah heuristik, bukan jaminan aman." data-en="Not financial advice. The risk score is a heuristic, not a safety guarantee."></span></footer>
+</main><script src="/app.js"></script></body></html>
